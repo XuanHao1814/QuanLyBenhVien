@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.mycompany</groupId>
+    <artifactId>QuanLyBenhVien</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <dependencies>
+        <!-- Thư viện MongoDB Driver -->
+        <dependency>
+            <groupId>org.mongodb</groupId>
+            <artifactId>mongo-java-driver</artifactId>
+            <version>3.12.10</version>
+        </dependency>
+        <!-- Thư viện db4o -->
+<!-- Khai báo db4o dạng dependency tiêu chuẩn -->
+    <dependency>
+        <groupId>com.db4o</groupId>
+        <artifactId>db4o-full</artifactId>
+        <version>8.0.249</version>
+    </dependency>
+    </dependencies>
+    <packaging>jar</packaging>
+<properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <!-- Hạ bản target compiler xuống 17 nếu môi trường Maven runtime dùng Java 17 -->
+    <maven.compiler.release>17</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+</properties>
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>exec-maven-plugin</artifactId>
+            <version>3.1.0</version>
+            <configuration>
+                <mainClass>quanlybenhvien.Main</mainClass>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
+</project>

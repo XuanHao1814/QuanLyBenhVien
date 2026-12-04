@@ -1,0 +1,36 @@
+<CodeSnippet Format="1.1.0" xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+	<Header>
+		<Title>NQ</Title>
+		<Shortcut>NQ</Shortcut>
+		<Description>Code snippet for Native Query</Description>
+		<Author>db4objects Inc.</Author>
+		<SnippetTypes>
+		<SnippetType>Expansion</SnippetType>
+		</SnippetTypes>
+	</Header>
+	<Snippet>
+		<Declarations>
+			<Literal>
+				<ID>type</ID>
+				<ToolTip>Type</ToolTip>
+				<Default>MyType</Default>
+			</Literal>
+			<Literal>
+				<ID>var</ID>
+				<ToolTip>variable</ToolTip>
+				<Default>myType</Default>
+			</Literal>
+			<Literal>
+				<ID>expression</ID>
+				<ToolTip>Boolean expression</ToolTip>
+				<Default>return true;</Default>
+			</Literal>
+		</Declarations>
+    <Code Language="csharp"><![CDATA[
+      IList <$type$>
+        list = db.Query <$type$> (delegate ($type$ $var$) {
+              $expression$;
+            });]]>
+		</Code>
+	</Snippet>
+</CodeSnippet>

@@ -1,0 +1,12 @@
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\db4o_basic.exe.config
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\db4o_basic.exe
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\db4o_basic.pdb
+E:\All Projects\db4o_basic\db4o_basic\obj\Debug\db4o_basic.csproj.CoreCompileInputs.cache
+E:\All Projects\db4o_basic\db4o_basic\obj\Debug\db4o_basic.csproj.CopyComplete
+E:\All Projects\db4o_basic\db4o_basic\obj\Debug\db4o_basic.exe
+E:\All Projects\db4o_basic\db4o_basic\obj\Debug\db4o_basic.pdb
+E:\All Projects\db4o_basic\db4o_basic\obj\Debug\db4o_basic.csprojAssemblyReference.cache
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\Db4objects.Db4o.dll
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\Db4objects.Db4o.Linq.dll
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\Mono.Reflection.dll
+E:\All Projects\db4o_basic\db4o_basic\bin\Debug\Db4objects.Db4o.xml

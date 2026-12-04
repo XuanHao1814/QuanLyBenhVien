@@ -1,0 +1,13 @@
+# Thu muc sinh ra khi bien dich - may nao build cung tu tao lai
+target/
+
+# File cua IDE
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+nb-configuration.xml
+
+# File he thong
+.DS_Store
+Thumbs.db
